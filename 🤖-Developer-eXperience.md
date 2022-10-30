@@ -4,3 +4,5 @@ Het onderzoeken van de developer experience naar de door mij gekozen tech stack 
 
 ## Functie van Nuxt
 
+De basis functionaliteiten van nuxt hebben mij als ontwikkelaar erg verbaasd, zo 
+
