@@ -33,3 +33,5 @@ export default defineNuxtConfig({
   }
 })
 ```
+
+## Performance & Betrouwbaarheid
