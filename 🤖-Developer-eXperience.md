@@ -4,5 +4,4 @@ Het onderzoeken van de developer experience naar de door mij gekozen tech stack 
 
 ## Functie van Nuxt
 
-De basis functionaliteiten van nuxt hebben mij als ontwikkelaar erg verbaasd, zo 
-
+De basis functionaliteiten van nuxt hebben mij als ontwikkelaar erg verbaasd, bijvoorbeeld met de ingebouwde file rendering, simpele configuratie, ingebouwde data fetching, ingebouwde state management, asset handling en nog meer. 
