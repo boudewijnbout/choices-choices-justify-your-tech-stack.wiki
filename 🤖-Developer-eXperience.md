@@ -13,3 +13,24 @@ Toen ik begon met het bouwen van de CMD Midterm website in deze tech stack was i
 - `State management` (makkelijk states opslaan die overal in de applicatie opnieuw gebruikt kunnen worden)
 
 De meeste gave functie van nuxt3 vind ik de hybrid rendering. Ik heb dit zelf niet nodig gehad tijdens het bouwen van de CMD Midterm website, maar ik vind dit wel zó gaaf dat ik dit systeem even toe wil lichten. Hybrid rendering in nuxt3 is ingebouwd en geeft je als developer de mogelijkheid om per route een verschillende route opties mee te geven.
+
+
+```js
+export default defineNuxtConfig({
+  routeRules: {
+    // Static page generated on-demand, revalidates in background
+    '/blog/**': { swr: true },
+    // Static page generated on-demand once
+    '/articles/**': { static: true },
+    // Set custom headers matching paths
+    '/_nuxt/**': { headers: { 'cache-control': 's-maxage=0' } },
+    // Render these routes with SPA
+    '/admin/**': { ssr: false },
+    // Add cors headers
+    '/api/v1/**': { cors: true },
+    // Add redirect headers
+    '/old-page': { redirect: '/new-page' },
+    '/old-page2': { redirect: { to: '/new-page', statusCode: 302 } }
+  }
+})
+```
