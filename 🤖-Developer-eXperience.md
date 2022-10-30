@@ -4,4 +4,10 @@ Het onderzoeken van de developer experience naar de door mij gekozen tech stack 
 
 ## Functie van Nuxt
 
-De basis functionaliteiten van nuxt hebben mij als ontwikkelaar erg verbaasd, bijvoorbeeld met de ingebouwde file rendering, simpele configuratie, ingebouwde data fetching, ingebouwde state management, asset handling en nog meer. 
+Toen ik begon met het bouwen van de CMD Midterm website in deze tech stack was ik overrompeld met alle basis functionaliteiten en configuratie opties die nuxt3 vanuit de doos met zich meebrengt, dit zijn er een paar die ik erg prettig vond om te gebruiken:
+
+- Auto imports
+- Asset handling
+- File based routing
+- Data fetching
+- State management
