@@ -12,8 +12,7 @@ Toen ik begon met het bouwen van de CMD Midterm website in deze tech stack was i
 - `Data fetching` (functies die data inladen makkelijk maken)
 - `State management` (makkelijk states opslaan die overal in de applicatie opnieuw gebruikt kunnen worden)
 
-De meeste gave functie van nuxt3 vind ik de hybrid rendering. Ik heb dit zelf niet nodig gehad tijdens het bouwen van de CMD Midterm website, maar ik vind dit wel zó gaaf dat ik dit systeem even toe wil lichten. Hybrid rendering in nuxt3 is ingebouwd en geeft je als developer de mogelijkheid om per route een verschillende route opties mee te geven.
-
+De meeste gave functie van nuxt3 vind ik de hybrid rendering. Ik heb dit zelf niet nodig gehad tijdens het bouwen van de CMD Midterm website, maar ik vind dit wel zó gaaf dat ik dit systeem even toe wil lichten. Hybrid rendering in nuxt3 is ingebouwd en geeft je als developer de mogelijkheid om per route een verschillende route opties mee te geven. Hieronder staat een code-snippet die voor verschillende routes verschillende 'regels' definieert, bijvoorbeeld static page generation, spa routing, cors headers toevoegen en redirect headers toevoegen.
 
 ```js
 export default defineNuxtConfig({
