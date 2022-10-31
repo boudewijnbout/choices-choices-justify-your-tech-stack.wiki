@@ -40,10 +40,9 @@ export default defineNuxtConfig({
 
 <img width="800" alt="Scherm­afbeelding 2022-10-30 om 15 29 11" src="https://user-images.githubusercontent.com/45170095/199005814-0745a72d-26e4-4237-8818-bab5eb315a71.png">
 
-**Betrouwbaarheid**: Alhoewel nuxt3 nog niet super lang bestaat staat het wel op een solide basis van vue3. Doordat nuxt3 de basis vue principes en conventies gebruikt zijn er heel veel resources, documentaties en bug fixes op het internet te vinden, daarnaast is vue volledig open-source wat er voor zorgt dat iedereen eigenlijk meewerkt aan het verbeteren van vue3 en daarmee ook nuxt3. De community van vue is ook erg groot. Dit zorgt er voor dat bugs snel worden opgelost en dat er veel mogelijke oplossingen en verbeteringen op het internet te vinden zijn.
+**Betrouwbaarheid**: Alhoewel nuxt3 nog niet super lang bestaat staat het wel op een solide basis van vue3. Doordat nuxt3 de basis vue3 principes en conventies gebruikt zijn er heel veel resources, documentaties en bug fixes op het internet te vinden, daarnaast is vue volledig open-source wat er voor zorgt dat iedereen eigenlijk meewerkt aan het verbeteren van vue3 en daarmee ook nuxt3. De community van vue is ook erg groot. Dit zorgt er voor dat bugs snel worden opgelost en dat er veel mogelijke oplossingen en verbeteringen op het internet te vinden zijn.
 
 ## Gemak
 
-
-
+Tijdens het bouwen van de CMD Midterm website ervaarde ik zelf dat het gebruiken van nuxt3 wel iets lastiger was dan bijvoorbeeld sveltekit. 
 
