@@ -40,5 +40,5 @@ export default defineNuxtConfig({
 
 <img width="800" alt="Scherm­afbeelding 2022-10-30 om 15 29 11" src="https://user-images.githubusercontent.com/45170095/199005814-0745a72d-26e4-4237-8818-bab5eb315a71.png">
 
-**Betrouwbaarheid**: 
+**Betrouwbaarheid**: Alhoewel nuxt3 nog niet super lang bestaat staat het wel op een solide basis van vue3. Doordat nuxt3 de basis vue principes en conventies gebruikt zijn er heel veel resources, documentaties en bug fixes op het internet te vinden, daarnaast is vue volledig open-source wat er voor zorgt dat iedereen eigenlijk meewerkt aan het verbeteren van vue3 en daarmee ook nuxt3, omdat er zoveel developers met en ook aan vue werken worden bugs snel opgelost en zijn er veel mogelijke oplossingen en verbeteringen op het internet te vinden.
 
