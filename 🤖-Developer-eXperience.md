@@ -35,3 +35,8 @@ export default defineNuxtConfig({
 ```
 
 ## Performance & betrouwbaarheid
+
+Nuxt3 geeft goede testresultaten als het om performance gaat. Ik kwam hierachter door een lighthouse performance check te doen op mijn website, zie onderstaande schermafbeelding voor de testresultaten
+
+<img width="800" alt="Scherm­afbeelding 2022-10-30 om 15 29 11" src="https://user-images.githubusercontent.com/45170095/199005814-0745a72d-26e4-4237-8818-bab5eb315a71.png">
+
