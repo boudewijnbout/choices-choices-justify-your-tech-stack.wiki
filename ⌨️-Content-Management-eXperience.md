@@ -10,4 +10,6 @@ Toen ik begon met het gebruiken van prismic.io in dit project werd ik er weer aa
 - `Previews` (documenten zijn zichtbaar in de browser, voordat deze zijn gepubliceerd)
 - `Scheduled pushing` (documenten kunnen op een bepaalde dag en bepaalde tijd worden ingepland, zodat deze automatisch worden gepubliceerd
 
+### Slice machine 
+
 De functie waar ik het nog even over wil hebben is de slice machine. Ik heb de slice machine zelf nog niet gebruikt tijdens het bouwen van de CMD Midterm website, maar ik wil dit in de toekomst zeker wel gaan gebruiken. De slice machine geeft je als developer de mogelijkheid om bepaalde secties van je pagina alvast te maken, bijvoorbeeld een sectie met een achtergrondafbeelding en een button. Deze zogenoemde `slice` kan je als developer al helemaal opmaken en de data ophalen vanuit prismic. Het gaafste van alles is dat je hiermee een reusable component heb t gemaakt die de eindgebruikers ook kunnen gebruiken op welke pagina dan ook. Hier komt ook nog bij dat de slice geen vaste positie op een pagina heeft, hierdoor kunnen de eindgebruikers zelf helemaal de pagina lay-out veranderen en bijbehorende content van de slice aanpassen.
