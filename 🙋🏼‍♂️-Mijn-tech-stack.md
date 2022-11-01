@@ -14,9 +14,4 @@ Nuxt is de server-side variant van het framework `Vue`. Aangezien dit framework 
 
 Prismic.io is een headless-cms wat bekend staat als simpel te gebruiken voor de eindgebruikers en makkelijk toe te passen als developer. Prismic.io heeft een simpele gebruikers interface, waardoor je gemakkelijk en snel content kan schrijven en kan publiceren. Als developer is prismic naar mijn mening ook een goede optie. Er zijn namelijk al veel integraties gemaakt die ervoor zorgen dat prismic naadloos aansluit met een hoop verschillende frameworks.
 
-### Bronnen:
-
-[Nuxt](https://v3.nuxtjs.org/)
-<br>
-[Prismic.io](https://prismic.io/)
 
