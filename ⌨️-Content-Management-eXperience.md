@@ -14,4 +14,6 @@ Toen ik begon met het gebruiken van prismic.io in dit project werd ik er weer aa
 
 De functie waar ik het nog even over wil hebben is de slice machine. Ik heb de slice machine zelf nog niet gebruikt tijdens het bouwen van de CMD Midterm website, maar ik wil dit in de toekomst zeker wel gaan gebruiken. De slice machine geeft je als developer de mogelijkheid om bepaalde secties van je pagina alvast te maken, bijvoorbeeld een sectie met een achtergrondafbeelding en een button. Deze zogenoemde `slice` kan je als developer al helemaal opmaken en de data ophalen vanuit prismic. Het gaafste van alles is dat je hiermee een reusable component heb t gemaakt die de eindgebruikers ook kunnen gebruiken op welke pagina dan ook. Hier komt ook nog bij dat de slice geen vaste positie op een pagina heeft, hierdoor kunnen de eindgebruikers zelf helemaal de pagina lay-out veranderen en bijbehorende content van de slice aanpassen.
 
-## Gemak
+## Gebruiksgemak
+
+Tijdens het gebruiken van prismic.io vorige sprint en deze sprint was ik erg te spreken over hoe simpel het is om op prismic.io content toe te voegen, daarnaast werkt prismic.io ook erg snel en is de applicatie op een strakke functionele manier vormgegeven die naar mijn mening voor veel verschillende eindgebruikers te volgen zal zijn. Prismic.io heeft ook een hele reeks aan video's online staan die veel uitleg geven over het gebruiken van het headless cms.
