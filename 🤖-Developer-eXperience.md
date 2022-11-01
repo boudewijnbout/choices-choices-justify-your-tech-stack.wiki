@@ -44,5 +44,5 @@ export default defineNuxtConfig({
 
 ## Gemak
 
-Tijdens het bouwen van de CMD Midterm website ervaarde ik zelf dat het gebruiken van nuxt3 wel iets lastiger was dan bijvoorbeeld sveltekit. 
+Tijdens het bouwen van de CMD Midterm website ervaarde ik zelf dat het gebruiken van nuxt3 wel iets lastiger was dan bijvoorbeeld sveltekit. Dit kwam vooral omdat vue op een aantal vlakken een hele andere syntax gebruikt dan ik gewend ben. Gelukkig heeft nuxt3 wel vrij uitgebreide documentatie er zijn er veel beantwoorde vragen en code snippets online te vinden die mij een helpende hand gaven bij het gebruiken van nuxt3 als mijn tech stack.
 
