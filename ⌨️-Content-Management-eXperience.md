@@ -8,7 +8,8 @@ Toen ik begon met het gebruiken van prismic.io in dit project werd ik er weer aa
 
 - `Slice machine` (geeft eindgebruikers de mogelijkheid om de website heel simpel, maar erg krachtig te veranderen)
 - `Previews` (documenten zijn zichtbaar in de browser, voordat deze zijn gepubliceerd)
-- `Scheduled pushing` (documenten kunnen op een bepaalde dag en bepaalde tijd worden ingepland, zodat deze automatisch worden gepubliceerd
+- `Scheduled pushing` (documenten kunnen op een bepaalde dag en bepaalde tijd worden ingepland, zodat deze automatisch worden gepubliceerd)
+- `Multiple users` (er kunnen meerdere personen tegelijk in een prismic omgeving werken, waardoor het publiceren nog sneller gaat)
 
 ### Slice machine 
 
