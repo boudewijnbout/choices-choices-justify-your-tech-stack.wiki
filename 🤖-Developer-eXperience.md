@@ -49,3 +49,7 @@ Tijdens het bouwen van de CMD Midterm website ervaarde ik zelf dat het gebruiken
 ## Heldere interface
 
 In mijn tech stack heb ik het al eerder gehad over het headless cms prismic.io. Prismic.io was in deze tech stack de api waar ik mijn data uit haalde om te gebruiken in mijn applicatie. Ik had prismic.io al gebruikt in mijn vorige tech stack, dus ik was met deze headless cms al bekend. Het gebruiken van prismic.io met nuxt3 was wel een stuk simpeler dan het gebruiken van prismic.io in sveltekit, omdat er voor nuxt3 vanuit prismic.io zelf al een package is gemaakt waardoor het integreren een heel stuk sneller en simpeler is gemaakt. Qua heldere interface zit het bij prismic.io wel goed, je kan natuurlijk in je code alle data in de console van je browser tonen, maar je kan ook gebruik maken van de online json viewer van prismic.io. Deze json viewer geeft je in één oogopslag alle data terug die er in de prismic repository staan opgeslagen. Al met al heb ik als ontwikkelaar ervaren dat prismic.io een heldere interface heeft.
+
+## Conclusie
+
+Als ontwikkelaar zou ik nuxt3 zeken aanraden, al helemaal als iemand al bekend is met vue. Persoonlijk vind ik nuxt3 een goed framework en werkt het prettig, alleen bepaalde zaken, zoals het meegeven van props en het fetchen van data vind ik (over) gecompliceerd en dit vind ik dan ook wel een minpunt aan nuxt3, maar verder vind ik nuxt3 een goed framework.
