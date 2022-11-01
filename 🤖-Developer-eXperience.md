@@ -52,4 +52,4 @@ In mijn tech stack heb ik het al eerder gehad over het headless cms prismic.io. 
 
 ## Conclusie
 
-Als ontwikkelaar zou ik nuxt3 zeken aanraden, al helemaal als iemand al bekend is met vue. Persoonlijk vind ik nuxt3 een goed framework en werkt het prettig, alleen bepaalde zaken, zoals het meegeven van props en het fetchen van data vind ik (over) gecompliceerd en dit vind ik dan ook wel een minpunt aan nuxt3, maar verder vind ik nuxt3 een goed framework.
+Als ontwikkelaar zou ik nuxt3 zeken aanraden, al helemaal als iemand al bekend is met vue. Persoonlijk vind ik nuxt3 een goed framework en werkt het prettig, alleen bepaalde zaken, zoals het meegeven van props en het fetchen van data vind ik (over) gecompliceerd en dit vind ik dan ook wel een minpunt aan nuxt3.
