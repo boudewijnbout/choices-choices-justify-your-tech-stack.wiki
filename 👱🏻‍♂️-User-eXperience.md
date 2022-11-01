@@ -1,1 +1,13 @@
-.
+# Introductie
+
+Het onderzoeken van de user experience in de door mij gekozen tech stack heb ik gedaan door het project van de CMD Midterm van vorige sprint opnieuw te bouwen in de tech stack die ik deze sprint heb gekozen en vervolgens te kijken hoe de verschillende ux principes die ik tijdens het afgelopen leerjaar heb opgedaan in verhouding stonden met de door mij gekozen tech stack.
+
+## Toegankelijkheid
+
+Toegankelijkheid bied in nuxt3 geen extra uitdaging ten opzichte van een normaal project. Hiermee bedoel ik te zeggen dat je in nuxt3 geen extra stappen hoeft te nemen om je applicatie toegankelijk te maken ten opzichte van een normaal project, waarin je bijvoorbeeld geen framework gebruikt. Zie hieronder nog een screenshot met de resultaten van de toegankelijkheid's test die ik heb uitgevoerd met lighthouse.
+
+<img width="800" alt="Scherm­afbeelding 2022-10-30 om 15 34 35" src="https://user-images.githubusercontent.com/45170095/199230590-db36295a-c329-4d5d-b156-c48504490f10.png">
+
+## Performance
+
+
