@@ -14,6 +14,6 @@ Ook als het gaat om performance zit je bij nuxt3 aan het juiste adres. Nuxt3 geb
 
 <img width="800" alt="Scherm­afbeelding 2022-10-30 om 15 29 11" src="https://user-images.githubusercontent.com/45170095/199235811-262d32a7-1a61-4272-b02f-6285b35b0b4b.png">
 
+## Progressive enhancement
 
-
-
+Ik vind het interessant om het onderwerp progressive enhancement omtrent nuxt3 te benoemen en uit te leggen, dit omdat nuxt3 ingebouwde progressive enhancement heeft ten opzichte van bijvoorbeeld vue. Dit komt doordat de code die je in nuxt3 schrijft zowel op de client als op de server word uitgevoerd,  hierdoor werkt een nuxt3 applicatie zowel met javascript uit en aan. Ik vond het interessant om dit te noemen, omdat progressive enhancement naar mijn mening bijdraagt aan een goede ux en ook bijdraagt aan toegankelijkheid.
