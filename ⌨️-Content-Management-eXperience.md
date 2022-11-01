@@ -18,3 +18,7 @@ De functie waar ik het nog even over wil hebben is de slice machine. Ik heb de s
 ## Gebruiksgemak
 
 Tijdens het gebruiken van prismic.io vorige sprint en deze sprint was ik erg te spreken over hoe simpel het is om op prismic.io content toe te voegen, daarnaast werkt prismic.io ook erg snel en is de applicatie op een strakke functionele manier vormgegeven die naar mijn mening voor veel verschillende eindgebruikers te volgen zal zijn. Prismic.io heeft ook een hele reeks aan video's online staan die veel uitleg geven over het gebruiken van het headless cms.
+
+## Conclusie
+
+Persoonlijk zou ik zeker prismic.io aanraden om te gebruiken bij het ontwikkelen van verschillende projecten, omdat: de opzet gemakkelijk is, de content makkelijk toe te voegen is, data ophalen voor de ontwikkelaar goed te doen is en bovenal er een simpele goede vormgeving is gebruikt.
