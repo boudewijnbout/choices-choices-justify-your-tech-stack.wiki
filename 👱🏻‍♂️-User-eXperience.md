@@ -10,7 +10,7 @@ Toegankelijkheid bied in nuxt3 geen extra uitdaging ten opzichte van een normaal
 
 ## Performance
 
-Ook als het gaat om performance zit je bij nuxt3 aan het juiste adres. Nuxt3 gebruikt nu net zoals sveltekit ook `vite` een razendsnelle dev server die aan een project werken erg prettig maakt, daarnaast is nuxt3 tot wel twee keer zo snel als de vorige versie van nuxt en dat zie je ook in onderstaande testresultaten. Het is ook nog interessant om te noemen dat nuxt3 zijn pagina's heel slim inlaadt, hiermee bedoel ik dat een pagina heel snel interactief is voor de eindgebruiker, maar er stiekem op de achtergrond nog javascript wordt ingeladen, maar hiermee word dus niet de user experience belemmerd.
+Ook als het gaat om performance zit je bij nuxt3 aan het juiste adres. Nuxt3 gebruikt nu net zoals sveltekit ook `vite`. Vite is een razendsnelle dev server die aan een project werken erg prettig maakt, daarnaast is nuxt3 tot wel twee keer zo snel als de vorige versie van nuxt en dat zie je ook in onderstaande testresultaten. Het is ook nog interessant om te noemen dat nuxt3 zijn pagina's heel slim inlaadt, hiermee bedoel ik dat een pagina heel snel interactief is voor de eindgebruiker, maar er stiekem op de achtergrond nog javascript wordt ingeladen, maar hiermee word dus niet de user experience belemmerd.
 
 <img width="800" alt="Scherm­afbeelding 2022-10-30 om 15 29 11" src="https://user-images.githubusercontent.com/45170095/199235811-262d32a7-1a61-4272-b02f-6285b35b0b4b.png">
 
