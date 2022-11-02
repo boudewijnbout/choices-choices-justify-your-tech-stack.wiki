@@ -20,4 +20,4 @@ Ik vind het interessant om het onderwerp progressive enhancement omtrent nuxt3 t
 
 ## Conclusie
 
-Op het gebied van user experience zou ik nuxt3 ook aanraden. Dit omdat nuxt3 een goede performance heeft en goed is voor toegankelijkheid. Alles te samen bied nuxt3 een goede user experience aan.
+Op het gebied van user experience zou ik nuxt3 zeker aanraden. Dit omdat nuxt3 een goede performance heeft en goed is voor toegankelijkheid. Alles te samen bied nuxt3 een goede user experience aan.
