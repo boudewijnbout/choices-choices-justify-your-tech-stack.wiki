@@ -1,5 +1,3 @@
-## 👋 Welkom
-
 In deze wiki zijn de resultaten te vinden van mijn tech stack onderzoek. Mijn tech stack bestaat uit de volgende tools:
 
 - **Nuxt3** - Front-end
